@@ -26,6 +26,6 @@
   </a>
   <img src="https://img.shields.io/badge/Discord-1a1a1a?style=for-the-badge&logo=discord&logoColor=b30000" />
   <img src="https://img.shields.io/badge/Substack-1a1a1a?style=for-the-badge&logo=substack&logoColor=b30000"/>
-  <img src="https://img.shields.io/badge/Notion-1a1a1a?style=for-the-badge&logo=notion&logoColor=c9d1d9" />
-  <img src="https://img.shields.io/badge/Reditt-1a1a1a?style=for-the-badge&logo=reditt&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Notion-1a1a1a?style=for-the-badge&logo=notion&logoColor=b30000" />
+  <img src="https://img.shields.io/badge/Reditt-1a1a1a?style=for-the-badge&logo=reditt&logoColor=b30000" />
 </p>
