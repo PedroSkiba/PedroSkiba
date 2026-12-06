@@ -18,7 +18,7 @@ Na penumbra da tela, o código e a criação são o meu único refúgio. Este gr
 
 
  <p aling="center"> 
-      ━━━━━━━━━━━━━━━━━━━━━━━━ ⸸ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━ ⸸ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  </p>
  
 ### 𐌸 Redes Sociais
