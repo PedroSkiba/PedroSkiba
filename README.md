@@ -25,7 +25,7 @@
     <img src="https://img.shields.io/badge/Instagram-1a1a1a?style=for-the-badge&logo=instagram&logoColor=b30000" alt="Instagram" />
   </a>
   
-  <a href="https://www.discord.com/pedroskiba" target="_blank">
+  <a href="https://www.discord.com/1579198298663813156" target="_blank">
     <img src="https://img.shields.io/badge/Discord-1a1a1a?style=for-the-badge&logo=discord&logoColor=b30000" alt="Discord" />
   </a>
   
