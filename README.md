@@ -11,15 +11,12 @@
   ━━━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━━━
 </p>
 
-### 🕯️ Sobre Mim
-
-- 🦇 **Design:** Criação visual, manipulação de imagens, interfaces e projetos autorais.
-- ⚗️ **Ideias:** Experimentação prática, ciência e aprendizado contínuo.
-- 🌑 **Aprendendo:** Web design, idiomas e novas ferramentas criativas.
+### ✟ Sobre Mim
+Na penumbra da tela, o código e a criação são o meu único refúgio. Este grimório guarda o que construo no silêncio da madrugada, onde encontro o meu escape.𐕣
 
 <br/>
 
-### 🗡️ Redes Sociais
+### 𐌸 Redes Sociais
 <p align="left">
  <a href="https://instagram.com/pedro.skiba" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-1a1a1a?style=for-the-badge&logo=instagram&logoColor=b30000" alt="Instagram" />
