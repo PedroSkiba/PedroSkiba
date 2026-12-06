@@ -13,7 +13,7 @@
 
 ### ✟ Sobre Mim
 $\color{#b30000}\text{\it Na penumbra da tela, o código e a criação são o meu único refúgio.}$
-$\color{#b30000}\text{\it Este grimório guarda o que construo no silêncio da madrugada, onde encontro o meu escape.𐕣}$
+$\color{#b30000}\text{\it Este grimório guarda o que construo no silêncio da madrugada, onde encontro o meu escape. 𐕣 }$
 
 <br/>
 
