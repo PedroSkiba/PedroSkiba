@@ -19,11 +19,13 @@
 
 <br/>
 
-### 🗡️ Ferramentas
+### 🗡️ Redes Sociais
 <p align="left">
-  <img src="https://img.shields.io/badge/Affinity-1a1a1a?style=for-the-badge&logo=affinity&logoColor=b30000" />
-  <img src="https://img.shields.io/badge/Photoshop-1a1a1a?style=for-the-badge&logo=adobephotoshop&logoColor=b30000" />
-  <img src="https://img.shields.io/badge/Canva-1a1a1a?style=for-the-badge&logo=canva&logoColor=b30000" />
+  <a href="(https://www.instagram.com/pedro.skiba/)" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-1a1a1a?style=for-the-badge&logo=instagram&logoColor=b30000" />
+  </a>
+  <img src="https://img.shields.io/badge/Discord-1a1a1a?style=for-the-badge&logo=discord&logoColor=b30000" />
+  <img src="https://img.shields.io/badge/Substack-1a1a1a?style=for-the-badge&logo=substack&logoColor=b30000"/>
   <img src="https://img.shields.io/badge/Notion-1a1a1a?style=for-the-badge&logo=notion&logoColor=c9d1d9" />
-  <img src="https://img.shields.io/badge/GitHub-1a1a1a?style=for-the-badge&logo=github&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Reditt-1a1a1a?style=for-the-badge&logo=reditt&logoColor=c9d1d9" />
 </p>
