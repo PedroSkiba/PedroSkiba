@@ -8,7 +8,7 @@
 
 <!-- Divisória Sombria -->
 <p align="center">
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━
 </p>
 
 ### ✟ Sobre Mim
@@ -16,7 +16,8 @@ Na penumbra da tela, o código e a criação são o meu único refúgio. Este gr
 
 <br/>
 <p aling="center"> 
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ⸸ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━ ⸸ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+</p>
 ### 𐌸 Redes Sociais
 <p align="left">
  <a href="https://instagram.com/pedro.skiba" target="_blank">
