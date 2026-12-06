@@ -15,8 +15,11 @@
 Na penumbra da tela, o código e a criação são o meu único refúgio. Este grimório guarda o que construo no silêncio da madrugada, onde encontro o meu escape.𐕣
 
 <br/>
+
+
  <p aling="center"> 
       ━━━━━━━━━━━━━━━━━━━━━━━━ ⸸ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ </p>
  
 ### 𐌸 Redes Sociais
 <p align="left">
