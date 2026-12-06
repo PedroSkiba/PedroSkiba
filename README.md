@@ -24,8 +24,14 @@
  <a href="https://instagram.com/pedro.skiba" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-1a1a1a?style=for-the-badge&logo=instagram&logoColor=b30000" alt="Instagram" />
   </a>
-  <img src="https://img.shields.io/badge/Discord-1a1a1a?style=for-the-badge&logo=discord&logoColor=b30000" />
-  <img src="https://img.shields.io/badge/Substack-1a1a1a?style=for-the-badge&logo=substack&logoColor=b30000"/>
+  
+  <a href="https://www.discord.com/pedroskiba" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-1a1a1a?style=for-the-badge&logo=discord&logoColor=b30000" alt="Discord" />
+  </a>
+  
+  <a href="https://pedroskiba.substack.com" target="_blank">
+    <img src="https://img.shields.io/badge/Substack-1a1a1a?style=for-the-badge&logo=substack&logoColor=b30000" alt="Substack" />
+  </a>
   <img src="https://img.shields.io/badge/Notion-1a1a1a?style=for-the-badge&logo=notion&logoColor=b30000" />
   <img src="https://img.shields.io/badge/Reditt-1a1a1a?style=for-the-badge&logo=reditt&logoColor=b30000" />
 </p>
